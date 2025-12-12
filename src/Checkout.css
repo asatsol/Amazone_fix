@@ -1,0 +1,23 @@
+.checkout__header {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px;
+}
+.checkout__title {
+  padding: 10px;
+  border-bottom: 1px solid lightgray;
+}
+.checkout__ad {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.checkout__item {
+  display: flex;
+  margin: 20px;
+  padding: 10px;
+  border-bottom: 1px solid lightgray;
+}
+.checkout__itemInfo {
+  flex: 1;
+  margin-left: 20px;
+}
